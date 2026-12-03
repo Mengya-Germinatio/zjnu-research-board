@@ -1,27 +1,159 @@
 {
- "generated_at": "2026-12-02T11:27:27",
+ "generated_at": "2026-12-03T22:58:54",
  "stats": {
-  "items": 974,
+  "items": 986,
   "cols": 47,
   "privacy_filtered": 3
  },
  "public": true,
  "items": [
   {
-   "title": "初阳学院第十届班级风采展示活动举行",
-   "date": "2026-12-02",
-   "url": "http://news.zjnu.edu.cn/2026/1202/c8449a595224/page.htm",
+   "title": "明德·求真大讲堂第30讲(李润伟，宁波东方理工大学)",
+   "date": "2026-12-03",
+   "url": "http://hcxy.zjnu.edu.cn/2026/1203/c16587a595327/page.htm",
+   "source": "化材学院·化学前沿系列讲座",
+   "section": "学院讲座",
+   "kind": "强相关",
+   "cat": "讲座与学术",
+   "color": "#6366f1",
+   "first_seen": "2026-12-03T22:51:58"
+  },
+  {
+   "title": "明德·求真大讲堂第31讲(吴琛，浙江大学)",
+   "date": "2026-12-03",
+   "url": "http://hcxy.zjnu.edu.cn/2026/1203/c16587a595328/page.htm",
+   "source": "化材学院·化学前沿系列讲座",
+   "section": "学院讲座",
+   "kind": "强相关",
+   "cat": "讲座与学术",
+   "color": "#6366f1",
+   "first_seen": "2026-12-03T22:51:58"
+  },
+  {
+   "title": "12月5日-中学物理教育专题讲座（季倬，正高级教师）",
+   "date": "2026-12-03",
+   "url": "http://wdxy.zjnu.edu.cn/2026/1203/c11681a595287/page.htm",
+   "source": "物电学院·学术报告",
+   "section": "学院讲座",
+   "kind": "强相关",
+   "cat": "讲座与学术",
+   "color": "#6366f1",
+   "first_seen": "2026-12-03T22:51:58"
+  },
+  {
+   "title": "浙江师范大学全国大学外语等级考试告考生书",
+   "date": "2026-12-03",
+   "url": "http://jwc.zjnu.edu.cn/2026/1203/c4331a595305/page.htm",
+   "source": "教务处·文件通知",
+   "section": "竞赛训练",
+   "kind": "相关",
+   "cat": "竞赛与训练",
+   "color": "#f59e0b",
+   "first_seen": "2026-12-03T22:51:58"
+  },
+  {
+   "title": "初阳学院2026-2027学年第一学期期末考试的通知",
+   "date": "2026-12-03",
+   "url": "https://cyxy.zjnu.edu.cn/2026/1203/c7238a595338/page.htm",
+   "source": "初阳学院·教务信息",
+   "section": "教学教务",
+   "kind": "相关",
+   "cat": "教务",
+   "color": "#64748b",
+   "first_seen": "2026-12-03T22:51:58"
+  },
+  {
+   "title": "“先进催化材料”教育部重点实验室学术委员会会议在浙师大举行",
+   "date": "2026-12-03",
+   "url": "http://news.zjnu.edu.cn/2026/1203/c8450a595319/page.htm",
    "source": "浙师大·首页",
    "section": "校网首页",
    "kind": "兜底",
    "cat": "校级动态",
    "color": "#94a3b8",
-   "first_seen": "2026-12-02T11:27:20"
+   "first_seen": "2026-12-03T22:51:58"
+  },
+  {
+   "title": "工学院焦卫东课题组在多传感信息融合图神经网络机器故障诊断领域取得重要进展",
+   "date": "2026-12-03",
+   "url": "http://news.zjnu.edu.cn/2026/1203/c8450a595294/page.htm",
+   "source": "浙师大·首页",
+   "section": "校网首页",
+   "kind": "兜底",
+   "cat": "校级动态",
+   "color": "#94a3b8",
+   "first_seen": "2026-12-03T22:51:58"
+  },
+  {
+   "title": "工学院装备状态监测与智能维护技术研究团队在装备剩余使用寿命预测领域取得重要进展",
+   "date": "2026-12-03",
+   "url": "http://news.zjnu.edu.cn/2026/1203/c8450a595291/page.htm",
+   "source": "浙师大·首页",
+   "section": "校网首页",
+   "kind": "兜底",
+   "cat": "校级动态",
+   "color": "#94a3b8",
+   "first_seen": "2026-12-03T22:51:58"
   },
   {
    "title": "全省流域环境数智监测与修复重点实验室学术委员会会议暨环境健康与污染控制国际科技合作基地学术会议举行",
    "date": "2026-12-02",
-   "url": "http://news.zjnu.edu.cn/2026/1202/c8450a595226/page.htm",
+   "url": "https://news.zjnu.edu.cn/2026/1202/c8450a595226/page.htm",
+   "source": "科技处·科研动态(团队成果)",
+   "section": "成果统计",
+   "kind": "相关",
+   "cat": "论文与成果",
+   "color": "#10b981",
+   "first_seen": "2026-12-03T22:51:58"
+  },
+  {
+   "title": "速看｜国自然项目资金违规行为清单发布‼️",
+   "date": "2026-12-02",
+   "url": "https://mp.weixin.qq.com/s/2QBehdiCl9XBYGirUVmIkQ",
+   "source": "科技处·科研动态(团队成果)",
+   "section": "成果统计",
+   "kind": "相关",
+   "cat": "论文与成果",
+   "color": "#10b981",
+   "first_seen": "2026-12-03T22:51:58"
+  },
+  {
+   "title": "浙师大党委理论学习中心组召开学习（扩大）会 专题学习习近平总书记关于基层工作方法的重要论述",
+   "date": "2026-12-02",
+   "url": "http://news.zjnu.edu.cn/2026/1202/c8449a595263/page.htm",
+   "source": "浙师大·首页",
+   "section": "校网首页",
+   "kind": "兜底",
+   "cat": "校级动态",
+   "color": "#94a3b8",
+   "first_seen": "2026-12-03T22:51:58"
+  },
+  {
+   "title": "设计学院20部作品入选2026米兰游戏动漫周",
+   "date": "2026-12-02",
+   "url": "http://news.zjnu.edu.cn/2026/1202/c8449a595265/page.htm",
+   "source": "浙师大·首页",
+   "section": "校网首页",
+   "kind": "兜底",
+   "cat": "校级动态",
+   "color": "#94a3b8",
+   "first_seen": "2026-12-03T22:51:58"
+  },
+  {
+   "title": "教育学院潘涌教授在《光明日报》发表文章",
+   "date": "2026-12-02",
+   "url": "http://news.zjnu.edu.cn/2026/1202/c8450a595271/page.htm",
+   "source": "浙师大·首页",
+   "section": "校网首页",
+   "kind": "兜底",
+   "cat": "校级动态",
+   "color": "#94a3b8",
+   "first_seen": "2026-12-03T22:51:58"
+  },
+  {
+   "title": "初阳学院第十届班级风采展示活动举行",
+   "date": "2026-12-02",
+   "url": "http://news.zjnu.edu.cn/2026/1202/c8449a595224/page.htm",
    "source": "浙师大·首页",
    "section": "校网首页",
    "kind": "兜底",
@@ -505,24 +637,24 @@
   {
    "title": "计算机学院高宏教授团队荣获IEEE IPCCC 2026最佳论文奖",
    "date": "2026-11-27",
-   "url": "http://news.zjnu.edu.cn/2026/1127/c8450a594940/page.htm",
-   "source": "浙师大·首页",
-   "section": "校网首页",
-   "kind": "兜底",
-   "cat": "校级动态",
-   "color": "#94a3b8",
-   "first_seen": "2026-12-02T11:27:20"
+   "url": "https://news.zjnu.edu.cn/2026/1127/c8450a594940/page.htm",
+   "source": "科技处·科研动态(团队成果)",
+   "section": "成果统计",
+   "kind": "相关",
+   "cat": "论文与成果",
+   "color": "#10b981",
+   "first_seen": "2026-12-03T22:51:58"
   },
   {
    "title": "杭州高等研究院程意副研究员在 Advanced Functional Materials 发表全固态电池研究成果",
    "date": "2026-11-27",
-   "url": "http://news.zjnu.edu.cn/2026/1127/c8450a594897/page.htm",
-   "source": "浙师大·首页",
-   "section": "校网首页",
-   "kind": "兜底",
-   "cat": "校级动态",
-   "color": "#94a3b8",
-   "first_seen": "2026-12-02T11:27:20"
+   "url": "https://news.zjnu.edu.cn/2026/1127/c8450a594897/page.htm",
+   "source": "科技处·科研动态(团队成果)",
+   "section": "成果统计",
+   "kind": "相关",
+   "cat": "论文与成果",
+   "color": "#10b981",
+   "first_seen": "2026-12-03T22:51:58"
   },
   {
    "title": "新华网：生活观察｜怎样从“晚起半小时”到“真正睡得好”",
