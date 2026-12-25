@@ -1,12 +1,23 @@
 {
- "generated_at": "2026-12-25T11:33:33",
+ "generated_at": "2026-12-25T23:32:36",
  "stats": {
-  "items": 1141,
+  "items": 1145,
   "cols": 47,
   "privacy_filtered": 3
  },
  "public": true,
  "items": [
+  {
+   "title": "浙江省自然科学基金委员会办公室关于开展省自然科学基金和省公益技术应用研究在研项目2026年度进展报告填报工作的通知",
+   "date": "2026-12-25",
+   "url": "http://kjc.zjnu.edu.cn/2026/1225/c17017a596927/page.htm",
+   "source": "科技处·项目管理",
+   "section": "科研项目",
+   "kind": "强相关",
+   "cat": "科研项目申报",
+   "color": "#0ea5e9",
+   "first_seen": "2026-12-25T23:32:29"
+  },
   {
    "title": "化学前沿系列讲座 1月7日 卢华 教授 学术报告",
    "date": "2026-12-25",
@@ -39,6 +50,39 @@
    "cat": "讲座与学术",
    "color": "#6366f1",
    "first_seen": "2026-12-25T11:33:26"
+  },
+  {
+   "title": "浙师大在第八届全国教育专业学位教学案例征集中斩获佳绩",
+   "date": "2026-12-25",
+   "url": "http://news.zjnu.edu.cn/2026/1225/c8449a596902/page.htm",
+   "source": "浙师大·首页",
+   "section": "校网首页",
+   "kind": "兜底",
+   "cat": "校级动态",
+   "color": "#94a3b8",
+   "first_seen": "2026-12-25T23:32:29"
+  },
+  {
+   "title": "国家孤独症儿童特殊教育资源中心入选浙江省新型智库联盟",
+   "date": "2026-12-25",
+   "url": "http://news.zjnu.edu.cn/2026/1225/c8449a596901/page.htm",
+   "source": "浙师大·首页",
+   "section": "校网首页",
+   "kind": "兜底",
+   "cat": "校级动态",
+   "color": "#94a3b8",
+   "first_seen": "2026-12-25T23:32:29"
+  },
+  {
+   "title": "生命科学学院陈子敬课题组在Current Biology发表研究成果",
+   "date": "2026-12-25",
+   "url": "http://news.zjnu.edu.cn/2026/1225/c8450a596920/page.htm",
+   "source": "浙师大·首页",
+   "section": "校网首页",
+   "kind": "兜底",
+   "cat": "校级动态",
+   "color": "#94a3b8",
+   "first_seen": "2026-12-25T23:32:29"
   },
   {
    "title": "关于推荐 2027 年度浙江省“三农”领域 软科学课题选题的通知",
